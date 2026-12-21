@@ -1,0 +1,8 @@
+// Publicación en Cloudflare Workers: sirve los archivos de la app tal cual (sitio estático, sin paso de armado).
+{
+  "name": "gche-estudio",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./"
+  }
+}
